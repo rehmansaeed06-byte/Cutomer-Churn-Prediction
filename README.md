@@ -150,15 +150,4 @@ python main.py
 
 The script will generate visualizations, perform data preprocessing, train both machine learning models, and display their evaluation results.
 
-## Learning Outcomes
 
-Through this project, the following concepts are explored:
-
-- Data cleaning and integration.
-- Exploratory data analysis.
-- Data preprocessing pipelines.
-- Classification algorithms.
-- Model evaluation and comparison.
-- Feature importance analysis.
-- Data visualization using Python.
-- 
