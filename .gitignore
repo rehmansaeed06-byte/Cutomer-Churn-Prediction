@@ -1,0 +1,29 @@
+# Dataset files
+Client.csv
+Record.csv
+*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Temporary files
+tempCodeRunnerFile.py
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
