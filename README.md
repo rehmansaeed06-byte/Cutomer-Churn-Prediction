@@ -161,11 +161,4 @@ Through this project, the following concepts are explored:
 - Model evaluation and comparison.
 - Feature importance analysis.
 - Data visualization using Python.
-
-## License
-
-Add a license only after confirming that you have the rights to distribute the project and its contents.
-
----
-
-**Customer Churn Prediction | Python & Machine Learning**
+- 
